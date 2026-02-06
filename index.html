@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Somil Malik | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 100px 0;
+        }
+        .section-title {
+            font-weight: 700;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s ease;
+        }
+        footer {
+            background-color: #111;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Somil Malik</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navmenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#internship" class="nav-link">Internship</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Hi, I'm Somil Malik</h1>
+        <p class="lead">Computer Science Engineer | Cybersecurity Enthusiast | Cloud & DevOps Learner</p>
+        <a href="mailto:msomil0020@gmail.com" class="btn btn-light btn-lg m-2">Hire Me</a>
+        <a href="https://github.com/Maliksomil" target="_blank" class="btn btn-outline-light btn-lg m-2">View GitHub</a>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="container py-5">
+    <h2 class="section-title">About Me</h2>
+    <p class="text-center">
+        B.Tech Computer Science student at Lovely Professional University with strong interest in 
+        Cybersecurity, Cloud Computing, and DevOps. Experienced in building real-world projects 
+        involving AI, network auditing, and web security. Passionate about solving complex problems 
+        and continuously learning modern technologies.
+    </p>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="bg-light py-5">
+    <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="row text-center">
+            <div class="col-md-3"><h5>Languages</h5><p>C, C++, Python</p></div>
+            <div class="col-md-3"><h5>Web</h5><p>HTML, CSS, Bootstrap</p></div>
+            <div class="col-md-3"><h5>Technologies</h5><p>Docker, Kubernetes, AWS, Git, CI/CD</p></div>
+            <div class="col-md-3"><h5>Soft Skills</h5><p>Leadership, Problem Solving, Adaptability</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="container py-5">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="card mb-4 p-3">
+        <h4>Deepfake Detector</h4>
+        <p>
+            AI-based video deepfake detection system built using PyTorch and OpenCV. 
+            Integrated Flask backend and deployed for real-time video stream analysis.
+        </p>
+        <a href="https://aisentinel.in" target="_blank">Live Project</a> |
+        <a href="https://github.com/Maliksomil" target="_blank">GitHub</a>
+    </div>
+
+    <div class="card p-3">
+        <h4>Wi-Fi Deauther Tool</h4>
+        <p>
+            Python-based cybersecurity auditing tool inspired by airodump-ng and aireplay-ng. 
+            Designed for authorized test networks with safety rate-limiting controls.
+        </p>
+        <a href="https://github.com/Maliksomil" target="_blank">GitHub</a>
+    </div>
+</section>
+
+<!-- Internship -->
+<section id="internship" class="bg-light py-5">
+    <div class="container">
+        <h2 class="section-title">Internship</h2>
+        <h4>Cybersecurity Intern – DRDO (Jun 2025 – Jul 2025)</h4>
+        <ul>
+            <li>Performed web security testing (OWASP Top 10).</li>
+            <li>Implemented reverse shell simulations for RCE understanding.</li>
+            <li>Studied OSI model & vulnerability mapping.</li>
+            <li>Researched virtualization & Android attack vectors.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Achievements -->
+<section class="container py-5">
+    <h2 class="section-title">Achievements</h2>
+    <ul>
+        <li>8th Rank – Hack Quest Hackathon (2024)</li>
+        <li>150+ DSA Problems Solved – Neo Colab</li>
+        <li>150+ Python Problems Completed – Code Tantra</li>
+    </ul>
+</section>
+
+<!-- Education -->
+<section id="education" class="bg-light py-5">
+    <div class="container">
+        <h2 class="section-title">Education</h2>
+        <p><strong>B.Tech CSE</strong> – Lovely Professional University (CGPA: 7.15)</p>
+        <p><strong>Intermediate</strong> – 85% | S.D Senior Secondary School</p>
+        <p><strong>Matriculation</strong> – 74% | Delhi International School</p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="container py-5 text-center">
+    <h2 class="section-title">Contact Me</h2>
+    <p><strong>Email:</strong> <a href="mailto:msomil0020@gmail.com">msomil0020@gmail.com</a></p>
+    <p><strong>Phone:</strong> <a href="tel:+919517733900">+91-9517733900</a></p>
+    <p>
+        <a href="https://linkedin.com/in/somil-malik" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/Maliksomil" target="_blank">GitHub</a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Somil Malik | All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
